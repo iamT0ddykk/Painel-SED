@@ -7,7 +7,7 @@ function App() {
   const [senha, setSenha] = useState("");
 
   async function handleSub() {
-    if (ra.length <= 14) {
+    if (ra.length <= 7) {
       toast.error("RA muito curto");
       return;
     }
